@@ -1,0 +1,15 @@
+.gitignore
+# Environnements virtuels
+.projetgit/
+.venv/
+
+# Fichiers temporaires Python
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Fichiers système
+.DS_Store
+Thumbs.db
